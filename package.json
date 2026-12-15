@@ -1,0 +1,14 @@
+{
+  "name": "neowise-candidate-triage",
+  "version": "1.0.0",
+  "description": "AI-assisted incoming request triage service with strict validation and manual review fallback",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  }
+}
